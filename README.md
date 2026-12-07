@@ -1,5 +1,5 @@
-# ReaLinks Warm Intros
+# Warm Intros
 
-The public pages of ReaLinks Warm Intros: home, setup guide and the Chrome extension's privacy policy.
+The public pages of Warm Intros: home, setup guide and the Chrome extension's privacy policy.
 
-Live at https://tomvinograd.github.io/realinks-warm-intros/
+Live at https://tomvinograd.github.io/warm-intros-site/
